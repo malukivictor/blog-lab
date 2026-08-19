@@ -1,19 +1,19 @@
-import blog from "./blog";
-import Header from "./Header";
-import About from "./About";
-import ArticleList from "./ArticleList";
+import Header from "./components/Header";
+import About from "./components/About";
+import ArticleList from "./components/ArticleList";
+import blogData from "./data/blog";
 
 function App() {
   return (
     <>
-      <Header name={blog.name} />
+      <Header name={blogData.name} />
 
       <About
-        image={blog.image}
-        about={blog.about}
+        image={blogData.image}
+        about={blogData.about}
       />
 
-      <ArticleList posts={blog.posts} />
+      <ArticleList posts={blogData.posts} />
     </>
   );
 }
